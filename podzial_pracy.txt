@@ -1,0 +1,26 @@
+Team W - Medieval timber-framed house - Modular kit
+Podzial pracy (modelowanie modulow)
+
+Karol Sadurski (5):
+- SM_Door
+- SM_Window
+- SM_Wall_Window
+- SM_Wall_Plain
+- SM_Roof_Panel
+
+Mateusz Zarski (3):
+- SM_Wall_Door
+- SM_Wall_Decor
+- SM_Post_Corner
+
+Jedrzej Wozniak (3):
+- SM_Jetty_Beam
+- SM_Pillar_Arcade
+- SM_Plinth_Stone
+
+Oskar Strupiechowski (3):
+- SM_Gable_Wall
+- SM_Roof_Ridge
+- SM_Chimney
+
+Plan modulow: https://github.com/s35222/team-W/tree/main/Modules%20plan
